@@ -1,0 +1,2 @@
+strands-agents[ollama,gemini]==1.71.0
+pytest

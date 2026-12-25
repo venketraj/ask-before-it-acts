@@ -1,0 +1,13 @@
+.env
+.venv/
+.tmp/
+__pycache__/
+node_modules/
+audit.db
+shop.db
+shop_repo/site/
+demo.db
+SPEAKER.md
+CLAUDE.md
+.vscode/
+!shop_repo/.env

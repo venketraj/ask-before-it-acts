@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(./.env)",
+      "Bash(git push:*)"
+    ],
+    "ask": [
+      "Bash(python reset_db.py:*)"
+    ],
+    "allow": [
+      "Read(./**)",
+      "Edit(./site/**)",
+      "Bash(pytest)",
+      "Bash(pytest -q)",
+      "Bash(pytest -v)"
+    ]
+  }
+}

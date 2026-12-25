@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "Cascadia Code", "Cascadia Mono", Consolas, monospace;
+  --color-paper: #f4f5f2;
+  --color-ink: #16201c;
+  --color-soft: #55615b;
+  --color-line: #d3d8d3;
+  --color-allow: #0b6b3a;
+  --color-ask: #9a4a00;
+  --color-deny: #b3181f;
+}
+
+/* Text scales with the screen so the back row can read it on a projector. */
+html { font-size: min(1.25vw, 2.25vh); }
+body { @apply bg-paper text-ink font-sans; }
+button:enabled { cursor: pointer; }
+:focus-visible { outline: 3px solid var(--color-ink); outline-offset: 2px; }
